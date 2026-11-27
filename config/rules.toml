@@ -1,0 +1,8 @@
+[thresholds]
+block_score = 80
+challenge_score = 45
+
+[rate_limits]
+window_seconds = 10
+max_events_per_ip = 5
+spike_score = 50
